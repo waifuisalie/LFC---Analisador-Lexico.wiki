@@ -1,9 +1,9 @@
 Welcome to the LFC---Analisador-Lexico wiki!
 
 this is out platformio.ini:
-`; PlatformIO Project Configuration File
+```; PlatformIO Project Configuration File
 ;
-;   Build options: build flags, source filter
+;   Build options: build flags, source filter``
 ;   Upload options: custom upload port, speed and extra flags
 ;   Library options: dependencies, extra library storages
 ;   Advanced options: extra scripting
@@ -25,4 +25,4 @@ build_unflags = -flto
 
 ; Optional: specify upload port
 ; upload_port = /dev/ttyUSB0
-`
+```
